@@ -2,7 +2,6 @@
 
 ### Patient Admissions Data Cleaning, Analysis & Visualization
 
-**Source:** Workora-Data Analytics healthcare/​pharmacy
 **Tool:** Microsoft Excel  
 **Focus:** Healthcare data analytics and data quality
 
