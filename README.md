@@ -1,8 +1,7 @@
 # Healthcare Data Visualization | Microsoft Excel
 
 ### Patient Admissions Data Cleaning, Analysis & Visualization
-
-**Author:** Muhammad Muneeb Kashif  
+ 
 **Tool:** Microsoft Excel  
 **Focus:** Healthcare data analytics and data quality
 
@@ -43,7 +42,6 @@ The analysis workflow considers:
 - Checking calculated fields such as length of stay and BMI.
 - Reviewing unusual values and potential duplicate records.
 
-**Data-quality note:** Missing values and questionable records should be reviewed rather than automatically replaced or deleted. The source workbook may retain unresolved issues for transparency.
 
 ## Analysis & Visualization Themes
 
@@ -55,7 +53,6 @@ The data supports exploration of:
 4. **Treatment and outcomes:** Medication patterns, treatment outcomes, and discharge dispositions.
 5. **Follow-up and readmissions:** Follow-up booking and 30-day readmission indicators.
 
-These are analysis themes, not claims of statistically established findings.
 
 ## Tools & Skills
 
@@ -68,10 +65,9 @@ These are analysis themes, not claims of statistically established findings.
 
 ## Project Files
 
-The repository may include:
+The repository includes:
 
 - **Excel workbook:** Patient admissions data and analysis.
-- **Dashboard screenshots:** Previews of completed visualizations, if uploaded.
 - **README.md:** Project background, scope, and documentation.
 
 ## How to Explore
@@ -87,13 +83,5 @@ This is a portfolio and educational data-analysis project, not a clinical decisi
 
 Data-quality flags, missing values, and implausible entries may affect interpretation. Descriptive patterns do not establish causation.
 
-## About the Author
-
-**Muhammad Muneeb Kashif**  
-Pharm.D student with interests in healthcare research, clinical data analysis, and practical applications of digital tools in pharmacy and healthcare.
-
-**GitHub:** [muhammadmuneebbinkashif](https://github.com/muhammadmuneebbinkashif)
-
----
 
 *Turning healthcare data into clearer, more useful insights through careful analysis and visualization.*
